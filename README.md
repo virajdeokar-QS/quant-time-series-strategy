@@ -2,19 +2,13 @@
 
 ## Project Goal
 
-This project builds a beginner-friendly but professional quantitative research project using **time-series analysis**.
-
-We test a simple idea:
-
 > If price has been trending upward recently and volatility is not too high, the stock may continue going up in the short term.
 
-This is called a **time-series momentum strategy** with a **volatility filter**.
+ **time-series momentum strategy** with a **volatility filter**.
 
 The project is designed for quant analyst / quant research / algorithmic trading applications.
 
 ---
-
-## What This Project Covers
 
 - Financial time-series data
 - Log returns
@@ -30,27 +24,6 @@ The project is designed for quant analyst / quant research / algorithmic trading
 - Strategy vs Buy & Hold comparison
 
 ---
-
-## Simple Explanation Like You Are 5
-
-Imagine a toy car.
-
-If the toy car has been moving forward for many days, we say:
-
-> “Maybe it will keep moving forward.”
-
-But if the road is very bumpy, we say:
-
-> “Better wait. Too risky.”
-
-So our strategy does this:
-
-1. Check if the stock price is moving up.
-2. Check if the market is not too wild.
-3. If both are true, we buy.
-4. If not, we stay out.
-
-That is the whole project.
 
 ---
 
@@ -81,7 +54,7 @@ quant_time_series_project/
 ├── tests/
 │   └── test_metrics.py
 │
-├── main.py                   # Run full project
+├── main.py                   
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -193,15 +166,6 @@ The strategy return is:
 ```python
 strategy_return = yesterday_signal * today_return
 ```
-
-Why yesterday signal?
-
-Because in real life, we cannot know today’s closing price before trading today.
-
-So we use yesterday’s signal for today’s return.
-
-We also subtract transaction costs whenever the signal changes.
-
 ---
 
 ## Performance Metrics
@@ -214,19 +178,6 @@ The project calculates:
 - Maximum drawdown
 - Hit ratio
 - Total return
-
----
-
-## Resume Bullet Points
-
-You can use this in your resume:
-
-**Time-Series Momentum & Volatility Strategy**
-- Built Python-based quantitative research framework to test time-series momentum signals with volatility-regime filtering on Indian equities.
-- Engineered return, momentum, volatility, and drawdown features using pandas and NumPy; evaluated strategy using Sharpe ratio, CAGR, maximum drawdown, and hit ratio.
-- Implemented backtesting logic with signal lagging and transaction-cost assumptions to avoid look-ahead bias and simulate realistic execution.
-
----
 
 ## Disclaimer
 
